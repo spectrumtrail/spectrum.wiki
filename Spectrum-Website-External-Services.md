@@ -4,7 +4,7 @@ SendGrid email client
 
 Google Domains for domain host
 
-Google G Suote for domain host for email
+Google G Suite for domain host for email
 * @spectrumtrailracing.com emails are domain authenticated here
 
 Heroku Database
